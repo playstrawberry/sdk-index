@@ -1,23 +1,36 @@
 STRAWBERRY PLUGIN SDK LICENCE
-Version 1.1 of 23 November 2026
+Version 1.2 of 20 December 2026
 Copyright (c) 2026 Strawberry Interactive LLC. All rights reserved.
 
 This licence is an agreement between you and Strawberry Interactive LLC, a Wyoming limited liability
-company ("we", "us"). You accept it by ticking the acceptance box on the "Get the SDK" page of our
-documentation, by accepting it when the Creator Kit asks you, or by downloading, installing or using
-the SDK in any other way. You must be 18 or older. If you accept for an organisation, you confirm that
-you may bind it, and "you" means the organisation.
+company ("we", "us"). If you accept for an organisation, you confirm that you have authority to bind
+it, and "you" means that organisation.
+
+You may accept this licence and use the SDK yourself. You may also expressly authorise an AI agent,
+script, CI system or other automated tool to accept this licence and use the SDK on your behalf.
+An instruction to build a project alone does not authorise acceptance.
+
+You or your authorised agent or tool may accept by choosing "Accept" on our "Get the SDK" page,
+accepting in strawberry-kit or strawberry-kit-mcp, setting STRAWBERRY_ACCEPT_LICENCE to this
+licence's version for the tool, or downloading, installing or using the SDK after notice of these
+terms. If you do not agree, do not download, install or use the SDK or direct anyone to do so.
+
+Acceptance on your behalf binds you, the person or organisation that authorised it. You are the
+licensee and remain fully responsible for all acts and omissions of your agents and tools in
+connection with the SDK as if they were your own, including compliance with section 4. No agent or
+tool acquires independent rights. This licence does not grant developer access or authorise anyone
+to accept other agreements for you.
 
 1. Definitions
-   "SDK": every package that we publish with this licence in it (among them the strawberry-plugin-api
+   "SDK" means every package that we publish with this licence in it (among them the strawberry-plugin-api
    crate and the Creator Kit programs strawberry-kit and strawberry-kit-mcp), their source code, the
    plugin interface definitions in wit/, their documentation, and every update of them that we provide.
-   "Third-Party Material": the parts of the SDK listed in THIRD-PARTY-NOTICES.md. They are licensed
+   "Third-Party Material" means the parts of the SDK listed in THIRD-PARTY-NOTICES.md. They are licensed
    to you under the licences named there (LICENSE-MIT, LICENSE-APACHE, wit/LICENSE-MIT,
    wit/LICENSE-APACHE, wit/LICENSE-MIT-MICROSOFT), not under this licence.
-   "Our Material": the SDK without the Third-Party Material, and the SDK as a whole package.
-   "Strawberry": the Strawberry server software and the Play Strawberry platform that we operate.
-   "Your Plugin": a plugin or other program that you write with the SDK.
+   "Our Material" means the SDK without the Third-Party Material, and the SDK as a whole package.
+   "Strawberry" means the Strawberry server software and the Play Strawberry platform that we operate.
+   "Your Plugin" means a plugin or other program that you write with the SDK.
 
 2. Third-Party Material
    Nothing in this licence limits, restricts or adds conditions to your rights in the Third-Party
@@ -26,18 +39,18 @@ you may bind it, and "you" means the organisation.
    to Our Material only.
 
 3. What you may do
-   We grant you a free, worldwide, non-exclusive, non-transferable licence, without the right to
-   sublicense, to download, install and use Our Material to develop, build and test Your Plugins for
-   Strawberry; to submit Your Plugins to Play Strawberry; and to let the code of Our Material become
-   part of Your Plugins as built for Strawberry.
+   Subject to your compliance with this licence, we grant you a free, worldwide, non-exclusive,
+   non-transferable licence, without the right to sublicense, to download, install and use Our
+   Material to develop, build and test Your Plugins for Strawberry, to submit Your Plugins to Play
+   Strawberry, and to let the code of Our Material become part of Your Plugins as built for Strawberry.
 
 4. Strawberry only
    Our Material, and every plugin or other program that contains or is built with Our Material, may
    be used only with Strawberry. You may not use, run, distribute, sell or offer them for, or adapt or
    port them to, any other server software, game server, platform or service. You may not use Our
    Material to build software that lets plugins built with it run anywhere other than Strawberry.
-   Your own code stays yours (section 6): you may use it anywhere once it no longer contains or
-   depends on Our Material.
+   Your own code stays yours (section 6), and you may use it anywhere once it no longer contains
+   or depends on Our Material.
 
 5. What you may not do
    Except as section 3 allows, you may not copy, publish, distribute, sublicense, sell, rent or lend
@@ -62,22 +75,58 @@ you may bind it, and "you" means the organisation.
    Strawberry stay governed by the Developer Agreement.
 
 10. No warranty
-   The SDK is free of charge and provided "as is", without any warranty, as far as the law allows.
+   WE PROVIDE THE SDK FREE OF CHARGE, "AS IS" AND "AS AVAILABLE". TO THE FULLEST EXTENT PERMITTED
+   BY LAW, WE DISCLAIM ALL EXPRESS, IMPLIED AND STATUTORY WARRANTIES, INCLUDING MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SDK
+   WILL BE ERROR-FREE, SECURE, UNINTERRUPTED OR COMPATIBLE WITH ANY PARTICULAR SOFTWARE.
 
 11. Liability
-   As far as the law allows, we are not liable for any loss or damage that arises from the SDK. This
-   does not apply to harm we cause on purpose or by gross negligence, to fraud, to death or personal
-   injury caused by our negligence, or to any liability that the law of your country does not allow
-   us to limit or exclude.
+   TO THE FULLEST EXTENT PERMITTED BY LAW, WE ARE NOT LIABLE FOR ANY LOSS OR DAMAGE ARISING FROM
+   THE SDK OR THIS LICENCE, INCLUDING INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES,
+   LOST PROFITS OR LOST DATA, EVEN IF ADVISED OF THE POSSIBILITY. OUR TOTAL LIABILITY FOR ALL
+   CLAIMS IS LIMITED TO WHAT YOU PAID US FOR THE SDK IN THE PRECEDING 12 MONTHS (USD 0 FOR THIS
+   FREE SDK). UNRELATED PURCHASES DO NOT COUNT. THESE LIMITS APPLY UNDER ANY LEGAL THEORY,
+   INCLUDING CONTRACT AND OUR ORDINARY NEGLIGENCE.
+
+   These exclusions and limits do not apply to intentional harm, gross negligence, fraud, death
+   or personal injury caused by our negligence, or liability that the law forbids us to exclude
+   or limit.
 
 12. Law and disputes
-   Wyoming law applies, subject to the mandatory protections of your country. Disputes are handled as
-   section 14 ("Law and disputes") of the Play Strawberry Terms of Service describes (Terms 3.5, published
-   21 October 2026).
+   Wyoming law governs this licence, subject to mandatory protections where you live. Individual
+   arbitration and the class-action waiver under section 14 of the Play Strawberry Terms of Use
+   apply only if you separately and expressly accepted that section, the version you accepted
+   covers the dispute and you did not opt out. The Federal Arbitration Act governs that arbitration
+   agreement. All its exceptions and opt-out rights remain in effect. Accepting this licence alone
+   does not constitute assent to arbitration or a class-action waiver or restart any opt-out period.
+
+   For disputes outside arbitration, we each agree to the exclusive jurisdiction of the Wyoming
+   state or federal courts with jurisdiction over the dispute. Either of us may bring an eligible
+   individual claim in small claims court where you live. You keep any right to a different court
+   that applicable law or your purchase terms preserve.
 
 13. Record of acceptance
-   We do not keep a record of your acceptance. The "Get the SDK" page keeps your tick in your own
-   browser, and the Creator Kit keeps the licence version you accepted and the time on your own
-   computer, so that each asks you again only when a new version of this licence comes. Neither is
-   sent to us. Records of acceptances given on our former download page (licence version 1.0) are
-   kept as our Privacy Policy describes.
+   We receive and keep no record of your acceptance under this licence. The "Get the SDK" page
+   remembers your choice, the version and the time in your browser if storage is available.
+   If you save your acceptance in strawberry-kit, it keeps the version, a fingerprint (SHA-256)
+   of the text and the time on your computer. Acceptance through STRAWBERRY_ACCEPT_LICENCE or
+   for a strawberry-kit-mcp session lasts only for that run or session and saves no file.
+   Neither the page nor the tools send your acceptance to us. Records from our former download
+   page (version 1.0) are kept as our Privacy Policy describes.
+
+14. Indemnification
+   To the fullest extent permitted by law, you must defend, indemnify and hold harmless Strawberry
+   Interactive LLC and its members, managers, employees and agents against third-party claims to
+   the extent arising from Your Plugins, your breach of this licence or unlawful use of the SDK
+   by you or your agents or tools. This includes resulting damages, judgments, settlements and
+   reasonable legal costs and attorneys' fees. You may not settle a claim on our behalf without
+   our prior written consent. These duties exclude any portion attributable to the protected
+   party's own fault.
+
+15. General provisions
+   15.1 Termination does not affect accrued claims or your duties to stop use and delete copies
+   under section 9. Sections 2, 4–8 and 10–15 continue to apply to the extent relevant to their purpose.
+   15.2 If any provision is unenforceable, the remaining provisions continue in effect.
+   15.3 A delay or failure to enforce a right does not waive it.
+   15.4 This licence is issued in English. Translations are for convenience. If they differ, the
+   English text controls to the extent permitted by law.
