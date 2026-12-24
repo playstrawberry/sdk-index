@@ -19,7 +19,6 @@ the rights those licences give you in that material.
   - src/events/world/mod.rs
   - wit/v0.2/entity.wit
   - wit/v0.2/forms.wit
-  - wit/v0.2/scoreboard.wit
   - wit/v0.2/uuid.wit
 - Files that contain this material, changed by Strawberry Interactive LLC in 2026 (Apache License 2.0,
   section 4(b)):
@@ -325,6 +324,7 @@ the rights those licences give you in that material.
   - wit/v0.2/potions.wit
   - wit/v0.2/recipe.wit
   - wit/v0.2/scheduler.wit
+  - wit/v0.2/scoreboard.wit
   - wit/v0.2/screens.wit
   - wit/v0.2/server.wit
   - wit/v0.2/sounds.wit
